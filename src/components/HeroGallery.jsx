@@ -95,7 +95,7 @@ export default function HeroGallery({ onOpenPhotoTour, onOpenPhotoTourAt }) {
         <button
           type="button"
           onClick={onOpenPhotoTour}
-          className="absolute bottom-4 right-4 flex cursor-pointer items-center gap-2 rounded-lg border border-ink bg-white px-3 py-1.5 text-[14px] font-semibold text-ink shadow-[0_1px_4px_rgba(0,0,0,0.18)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
+          className="absolute bottom-4 right-4 flex cursor-pointer items-center gap-2 rounded-lg border border-ink bg-white px-3 py-1.5 text-[13px] font-semibold text-ink shadow-[0_1px_4px_rgba(0,0,0,0.18)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
         >
           <DotGridIcon className="h-4 w-4" />
           Show all photos
