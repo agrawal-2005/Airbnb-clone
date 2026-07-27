@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+/* Airbnb Cereal VF — variable font matching the reference site exactly.
+   Weight axis 200–900; loaded from /assets/fonts/ (public dir). */
+@font-face {
+  font-family: "Airbnb Cereal VF";
+  src: url("/assets/fonts/AirbnbCerealVF.woff2") format("woff2-variations");
+  font-weight: 200 900;
+  font-display: swap;
+}
+
+/*
+  Design tokens — mirror design-spec.md ("Colors & tokens", "Typography", "Layout").
+  These are the ONLY source for colors/spacing/type. Do not introduce values that
+  aren't in design-spec.md or clearly measurable from ./reference/ screenshots.
+*/
+@theme {
+  --color-ink: #222222;         /* primary text */
+  --color-muted: #6a6a6a;       /* secondary text */
+  --color-muted2: #717171;      /* tertiary text / body copy */
+  --color-line: #dddddd;        /* borders */
+  --color-line-soft: #ebebeb;   /* subtle dividers */
+  --color-rausch: #ff385c;      /* brand accent / logo */
+  --color-grey100: #f7f7f7;
+  --color-grey200: #f2f2f2;
+  --color-grey300: #ebebeb;
+
+  /* Airbnb Cereal VF (self-hosted variable font) matching reference site,
+     followed by the reference's exact fallback stack. */
+  --font-sans: "Airbnb Cereal VF", Circular, -apple-system, BlinkMacSystemFont,
+    "system-ui", Roboto, "Helvetica Neue", sans-serif;
+
+  --shadow-card: 0 6px 16px rgba(0, 0, 0, 0.12);
+  --shadow-hover: 0 2px 4px rgba(0, 0, 0, 0.18);
+
+  /* container widths from spec */
+  --container-page: 1280px;
+  --container-header: 1760px;
+}
+
+/* card-border and reserve gradient (not expressible as single tokens above) */
+:root {
+  --card-border: rgba(0, 0, 0, 0.08);
+  --reserve-gradient: linear-gradient(to right, #e61e4d 0%, #e31c5f 50%, #d70466 100%);
+  --reserve-gradient-hover: linear-gradient(to right, #d81b5f 0%, #c31a5b 50%, #bd0463 100%);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.43;
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Respect reduced-motion globally (spec: honored throughout). */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

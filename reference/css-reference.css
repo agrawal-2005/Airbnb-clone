@@ -1,0 +1,1152 @@
+/*
+ * COMPLETE CSS REFERENCE — extracted from https://airbnb-clone-umber-two.vercel.app/
+ * Every computed style for every component, section by section.
+ * Viewport: 1440px wide
+ */
+
+
+/* ============================================================
+   1. HEADER
+   ============================================================ */
+
+/* Header container */
+.header {
+  display: block;
+  position: static;
+  width: 1440px;
+  height: 88px;
+  padding: 0 80px;
+  margin: 0;
+  background-color: #ffffff;
+  border-bottom: 1px solid #ebebeb;
+  color: #222222;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20.02px;
+}
+
+/* Header inner grid (3 equal columns) */
+.header__grid {
+  display: grid;
+  grid-template-columns: 426.664px 426.664px 426.664px;
+  align-items: center;
+  max-width: 1760px;
+  width: 1280px;
+  height: 87px;
+}
+
+/* Logo column */
+.header__logo-col {
+  display: flex;
+  align-items: center;
+  width: 103.406px;
+  height: 32px;
+  color: #ff385c;                 /* rausch red */
+  cursor: pointer;
+}
+
+/* Logo link + SVG */
+.header__logo-link {
+  display: flex;
+  align-items: center;
+  width: 103.406px;
+  height: 32px;
+  color: #ff385c;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+/* Search bar column */
+.header__search-col {
+  display: block;
+  width: 394.383px;
+  height: 48px;
+}
+
+/* Search bar pill container */
+.header__search-bar {
+  display: flex;
+  align-items: center;
+  width: 394.383px;
+  height: 48px;
+  padding: 0 8px;
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 9999px;           /* fully rounded pill */
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  cursor: pointer;
+  color: #222222;
+  font-size: 14px;
+}
+
+/* Search segment: "Anywhere" */
+.header__search-segment {
+  display: flex;
+  align-items: center;
+  height: 46px;
+  padding: 0 16px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20.02px;
+  color: #222222;
+  cursor: pointer;
+}
+
+/* Search segment: "Add guests" (muted) */
+.header__search-segment--muted {
+  display: flex;
+  align-items: center;
+  height: 46px;
+  padding: 0 16px;
+  font-size: 14px;
+  font-weight: 400;
+  color: #717171;                  /* muted gray */
+  cursor: pointer;
+}
+
+/* Search segment divider (vertical line) */
+.header__search-divider {
+  display: block;
+  width: 1px;
+  height: 24px;
+  background-color: #ebebeb;
+}
+
+/* Right column */
+.header__right-col {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 44.016px;
+}
+
+/* "Become a host" link */
+.header__become-host {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 44.016px;
+  padding: 12px 14px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20.02px;
+  color: #222222;
+  border-radius: 9999px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+/* Icon buttons (globe, menu) */
+.header__icon-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: #f2f2f2;
+  border-radius: 9999px;
+  cursor: pointer;
+  color: #222222;
+}
+
+
+/* ============================================================
+   2. TITLE BAR (above hero)
+   ============================================================ */
+
+.title-bar {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  width: 1120px;
+  height: 32.5px;
+}
+
+.title-bar__h1 {
+  display: block;
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 32.5px;
+  color: #222222;
+  margin: 0;
+}
+
+/* Share / Save button container */
+.title-bar__actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Share & Save buttons */
+.title-bar__btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 4px 8px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20.02px;
+  color: #222222;
+  background-color: transparent;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+
+/* ============================================================
+   3. HERO PHOTO GRID
+   ============================================================ */
+
+/* Hero section wrapper */
+.hero-section {
+  display: block;
+  width: 1280px;
+  margin: 0 80px;
+  padding: 24px 80px 0;
+}
+
+/* Photo grid (2-column CSS grid) */
+.hero__grid {
+  display: grid;
+  grid-template-columns: 556px 556px;
+  gap: 8px;
+  width: 1120px;
+  height: 491.227px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Hero images */
+.hero__img-main {
+  width: 556px;
+  height: 491.227px;
+  object-fit: cover;
+  border-radius: 0;              /* container handles rounding */
+}
+
+.hero__img-small {
+  width: 274px;
+  height: 241.609px;
+  object-fit: cover;
+  border-radius: 0;
+}
+
+/* "Show all photos" button */
+.hero__show-all-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  position: absolute;
+  padding: 6px 12px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20.02px;
+  color: #222222;
+  background-color: #ffffff;
+  border: 1px solid #222222;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.18);
+  cursor: pointer;
+}
+
+
+/* ============================================================
+   4. SUB-NAV (scroll-spy navigation)
+   ============================================================ */
+
+.subnav {
+  display: block;
+  position: fixed;
+  width: 1440px;
+  height: 65px;
+  background-color: #ffffff;
+  z-index: auto;
+  /* border-bottom shown via child */
+}
+
+/* SubNav link (active) */
+.subnav__link--active {
+  display: inline-block;
+  padding: 0 0 12px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20.02px;
+  color: #222222;
+  cursor: pointer;
+  text-decoration: none;
+  /* Active underline via border-bottom */
+}
+
+/* SubNav link (inactive) */
+.subnav__link {
+  display: inline-block;
+  padding: 0 0 12px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20.02px;
+  color: #717171;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+/* SubNav Reserve button (small, in nav bar) */
+.subnav__reserve-btn {
+  display: block;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20.02px;
+  color: #ffffff;
+  background: transparent;       /* gradient on parent */
+  border: none;
+  border-radius: 9999px;
+  cursor: pointer;
+  height: 40.016px;
+}
+
+/* SubNav price text */
+.subnav__price {
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 16.25px;
+  color: #222222;
+}
+
+
+/* ============================================================
+   5. LISTING BODY — Two-column layout
+   ============================================================ */
+
+/* Main 2-column grid */
+.listing-body__grid {
+  display: grid;
+  grid-template-columns: 652px 372px;
+  gap: 0 96px;                    /* 96px column gap */
+  width: 1120px;
+}
+
+/* "Entire serviced apartment in Candolim, India" */
+.listing-body__h2 {
+  display: block;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 31.46px;
+  color: #222222;
+  margin: 0;
+  width: 652px;
+}
+
+/* "3 guests · 1 bedroom · 1 bed · 1 bathroom" */
+.listing-body__subtitle {
+  display: block;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 22.88px;
+  color: #222222;
+  margin: 4px 0 0;
+  width: 652px;
+}
+
+
+/* ============================================================
+   6. GUEST FAVOURITE BADGE
+   ============================================================ */
+
+.guest-fav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 40px;
+}
+
+
+/* ============================================================
+   7. HIGHLIGHTS (3 feature rows)
+   ============================================================ */
+
+/* Highlight row */
+.highlight-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  width: 652px;
+  margin: 0 0 24px;
+}
+
+/* Highlight icon (SVG) */
+.highlight-icon {
+  width: 28px;
+  height: 28px;
+}
+
+/* Highlight title */
+.highlight-title {
+  display: block;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 22.88px;
+  color: #222222;
+}
+
+/* Highlight subtitle */
+.highlight-subtitle {
+  display: block;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 21.45px;
+  color: #717171;
+}
+
+
+/* ============================================================
+   8. DESCRIPTION
+   ============================================================ */
+
+.description__text {
+  display: block;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  color: #222222;
+  width: 652px;
+}
+
+/* "Show more" button (description) — with underline + chevron */
+.description__show-more {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin: 16px 0 0;
+  padding: 0;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 22.88px;
+  color: #222222;
+  background: transparent;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+
+/* ============================================================
+   9. RESERVE CARD (right sidebar)
+   ============================================================ */
+
+/* Sticky wrapper */
+.reserve-card__sticky {
+  position: sticky;
+  top: 104px;
+  width: 372px;
+}
+
+/* Card container */
+.reserve-card {
+  display: block;
+  width: 372px;
+  height: auto;
+  padding: 24px;
+  margin: 24px 0 0;
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+}
+
+/* Price "₹28,499" */
+.reserve-card__price {
+  display: block;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 31.46px;
+  color: #222222;
+  text-decoration: underline;
+}
+
+/* "for 5 nights" */
+.reserve-card__nights {
+  display: block;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20.02px;
+  color: #222222;
+}
+
+/* Reserve button (large, in card) */
+.reserve-card__btn {
+  display: inline-block;
+  width: 322px;                   /* full card width minus padding */
+  height: 50.875px;
+  padding: 14px 0;
+  margin: 16px 0 0;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 22.88px;
+  color: #ffffff;
+  background: transparent;       /* gradient on parent wrapper */
+  border: none;
+  border-radius: 9999px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+/* "Report this listing" */
+.reserve-card__report {
+  display: block;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20.02px;
+  color: #717171;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+
+/* ============================================================
+   10. CLAIM CARD ("Get 10% off")
+   ============================================================ */
+
+.claim-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 372px;
+  padding: 16px;
+  border: 1px solid #dddddd;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+
+/* ============================================================
+   11. WHERE YOU'LL SLEEP
+   ============================================================ */
+
+/* Section container (left column child) */
+.sleep-section {
+  display: block;
+  width: 652px;
+  margin: 40px 0 0;
+  padding: 32px 0 0;
+  border-top: 1px solid #ebebeb;
+}
+
+/* Section heading */
+.sleep-section__h2 {
+  display: block;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 31.46px;
+  color: #222222;
+  margin: 0;
+}
+
+/* Room cards grid */
+.sleep-section__grid {
+  display: grid;
+  grid-template-columns: 316px 316px;
+  gap: 20px;
+  margin: 24px 0 0;
+  width: 652px;
+}
+
+/* Room card */
+.sleep-section__card {
+  display: block;
+  width: 316px;
+  height: 299.391px;
+}
+
+/* Room card image */
+.sleep-section__card-img {
+  width: 316px;
+  height: 243.07px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+
+/* ============================================================
+   12. AMENITIES ("What this place offers")
+   ============================================================ */
+
+/* Section container (left column child) */
+.amenities-section {
+  display: block;
+  width: 652px;
+  margin: 40px 0 0;
+  padding: 32px 0 0;
+  border-top: 1px solid #ebebeb;
+}
+
+/* Section heading */
+.amenities-section__h2 {
+  display: block;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 31.46px;
+  color: #222222;
+  margin: 0;
+}
+
+/* Amenity grid (2-column) */
+.amenities__grid {
+  display: grid;
+  grid-template-columns: 318px 318px;
+  gap: 16px;
+  margin: 24px 0 0;
+  width: 652px;
+}
+
+/* Individual amenity row */
+.amenity-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 318px;
+  height: 40px;
+  padding: 8px 0;
+  font-size: 14px;            /* Note: 14px not 16px */
+  font-weight: 400;
+  line-height: 20.02px;
+  color: #222222;
+}
+
+/* "Show all 50 amenities" button */
+.amenities__show-all-btn {
+  display: inline-block;
+  margin: 24px 0 0;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 22.88px;
+  color: #222222;
+  background-color: transparent;
+  border: 1px solid #222222;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+
+/* ============================================================
+   13. CALENDAR ("5 nights in Candolim")
+   ============================================================ */
+
+.calendar__h2 {
+  display: block;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 31.46px;
+  color: #222222;
+  margin: 0;
+}
+
+
+/* ============================================================
+   14. REVIEWS ("Guest favourite")
+   ============================================================ */
+
+/* Review section container */
+.reviews-section {
+  display: block;
+  width: 1280px;
+  margin: 0 80px;
+  padding: 48px 80px;
+  border-top: 1px solid #ebebeb;
+}
+
+/* "Guest favourite" heading */
+.reviews__h2 {
+  display: block;
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 37.18px;
+  color: #222222;
+  margin: 8px 0 0;
+}
+
+/* Large "4.95" rating number */
+.reviews__big-rating {
+  display: block;
+  font-size: 100px;
+  font-weight: 600;
+  line-height: 100px;
+  color: #222222;
+}
+
+/* Rating category label (Cleanliness, Accuracy, etc.) */
+.reviews__category-label {
+  display: block;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 21.45px;
+  color: #222222;
+}
+
+/* Review cards grid */
+.reviews__grid {
+  display: grid;
+  grid-template-columns: 520px 520px;
+  gap: 40px 80px;
+  width: 1120px;
+  padding: 0 0 40px;
+}
+
+/* Individual review card */
+.review-card {
+  display: block;
+  width: 520px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20.02px;
+  color: #222222;
+}
+
+/* Review avatar */
+.review-card__avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 9999px;
+  object-fit: cover;
+}
+
+/* "Show more" on individual review */
+.review-card__show-more {
+  display: inline-block;
+  margin: 4px 0 0;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 21.45px;
+  color: #222222;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+/* "Show all 19 reviews" button */
+.reviews__show-all-btn {
+  display: inline-block;
+  margin: 40px 0 0;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 22.88px;
+  color: #222222;
+  background-color: transparent;
+  border: 1px solid #222222;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+
+/* ============================================================
+   15. LOCATION ("Where you'll be")
+   ============================================================ */
+
+.location-section {
+  display: block;
+  width: 1280px;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 48px 80px;
+  border-top: 1px solid #ebebeb;
+}
+
+.location__h2 {
+  display: block;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 31.46px;
+  color: #222222;
+  margin-bottom: 24px;
+}
+
+.location__address {
+  display: block;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 22.88px;
+  color: #222222;
+  margin-bottom: 24px;
+}
+
+.location__map {
+  width: 1120px;
+  height: 480px;
+  border-radius: 12px;
+  background-color: #e8eedf;
+  overflow: hidden;
+  position: relative;
+}
+
+.location__exact-text {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20.02px;
+  color: #222222;
+  margin-top: 18px;
+}
+
+/* Neighbourhood section */
+.location__neighbourhood-h3 {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 25.74px;
+  color: #222222;
+}
+
+.location__neighbourhood-text {
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 28px;             /* leading-7 */
+  color: #222222;
+  margin-top: 12px;
+}
+
+/* "Show more" (location) */
+.location__show-more {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin: 16px 0 0;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 21.45px;
+  color: #222222;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+
+/* ============================================================
+   16. HOST ("Meet your host")
+   ============================================================ */
+
+.host-section {
+  display: block;
+  width: 1280px;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 48px 80px;
+  border-top: 1px solid #ebebeb;
+}
+
+.host__h2 {
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 37.18px;
+  color: #222222;
+  margin: 0;
+}
+
+/* Two-column grid */
+.host__grid {
+  display: grid;
+  grid-template-columns: 340px 732px;
+  column-gap: 48px;
+  margin-top: 32px;
+}
+
+/* Host card */
+.host-card {
+  width: 340px;
+  padding: 30px 24px;
+  border: 1px solid #ebebeb;
+  border-radius: 24px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+  background-color: transparent;
+}
+
+/* Card inner flex (no gap) */
+.host-card__inner {
+  display: flex;
+  /* no gap — stats uses padding-left */
+}
+
+/* Avatar + name column */
+.host-card__avatar-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 190px;
+  flex-shrink: 0;
+}
+
+/* Avatar image */
+.host-card__avatar {
+  width: 88px;
+  height: 88px;
+  border-radius: 9999px;
+  object-fit: cover;
+}
+
+/* Verified badge */
+.host-card__badge {
+  width: 28px;
+  height: 28px;
+  border-radius: 9999px;
+  background-color: #ff385c;
+  color: #ffffff;
+  /* position: absolute; bottom-right of avatar */
+}
+
+/* Host name */
+.host-card__name {
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 27.5px;
+  color: #222222;
+  margin-top: 12px;
+  text-align: center;
+}
+
+/* "Host" label */
+.host-card__label {
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 18.59px;
+  color: #717171;
+  margin-top: 4px;
+}
+
+/* Stats column */
+.host-card__stats {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  justify-content: center;
+  padding-left: 20px;
+  /* divide-y via border-bottom on children */
+}
+
+/* Each stat section */
+.host-card__stat {
+  padding: 10px 0;
+  border-bottom: 1px solid #ebebeb;  /* except last child */
+}
+
+/* Stat number */
+.host-card__stat-number {
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 31.46px;
+  color: #222222;
+}
+
+/* Stat label */
+.host-card__stat-label {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 17.16px;
+  color: #717171;
+}
+
+/* Bio items */
+.host__bio {
+  margin-top: 22px;
+}
+
+.host__bio-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 21.45px;
+  color: #222222;
+  /* icon: 24×24 */
+}
+
+/* "Co-Hosts" heading */
+.host__cohosts-h3 {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 25.74px;
+  color: #222222;
+}
+
+/* Co-hosts grid */
+.host__cohosts-grid {
+  display: grid;
+  grid-template-columns: 238.664px 238.664px 238.672px;
+  column-gap: 8px;
+  row-gap: 16px;
+  margin-top: 16px;
+  margin-bottom: 30px;
+}
+
+/* Co-host item */
+.host__cohost-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Co-host avatar (photo) */
+.host__cohost-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 9999px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+/* Co-host avatar (initials) */
+.host__cohost-initial {
+  width: 40px;
+  height: 40px;
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+/* Co-host name */
+.host__cohost-name {
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 21.45px;
+  color: #222222;
+}
+
+/* "Host details" heading */
+.host__details-h3 {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 25.74px;
+  color: #222222;
+  margin-bottom: 16px;
+}
+
+/* Response rate text */
+.host__response-text {
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 21.45px;
+  color: #222222;
+}
+
+/* "Message host" button */
+.host__message-btn {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 14px 24px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 21.45px;
+  color: #222222;
+  background-color: #f2f2f2;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Shield disclaimer */
+.host__disclaimer {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 32px;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 18.59px;
+  color: #717171;
+}
+
+
+/* ============================================================
+   17. THINGS TO KNOW
+   ============================================================ */
+
+.things-section {
+  display: block;
+  width: 1280px;
+  margin: 0 80px;
+  padding: 48px 80px;
+  border-top: 1px solid #ebebeb;
+}
+
+.things__h2 {
+  display: block;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 31.46px;
+  color: #222222;
+  margin: 0 0 24px;
+  width: 1120px;
+}
+
+/* Column headings */
+.things__h3 {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 22.88px;
+  color: #222222;
+  margin: 24px 0 0;
+  width: 352px;
+}
+
+
+/* ============================================================
+   DESIGN TOKENS SUMMARY
+   ============================================================ */
+
+/*
+  Colors:
+    --ink:          #222222    (rgb 34,34,34)
+    --muted:        #717171    (rgb 113,113,113)
+    --rausch:       #ff385c    (rgb 255,56,92)
+    --white:        #ffffff
+    --grey100:      #f2f2f2    (rgb 242,242,242)
+    --line:         #ebebeb    (rgb 235,235,235)
+    --line-light:   #dddddd    (rgb 221,221,221)
+
+  Typography:
+    Base font:      14px / 20.02px line-height
+    H1 (title):     26px / 32.5px  / 600
+    H2 (section):   22px / 31.46px / 600
+    H2 (major):     26px / 37.18px / 600  (Meet your host, Guest favourite)
+    H3:             18px / 25.74px / 600  (Co-Hosts, Host details, Neighbourhood)
+    H3 (things):    16px / 22.88px / 600
+    Body:           16px / 26px    / 400  (description paragraphs)
+    Body small:     15px / 21.45px / 400  (highlight subtitle, response rate, show more)
+    Label:          14px / 20.02px / 400  (amenities, search segments, base)
+    Label small:    13px / 18.59px / 400  (Host label, shield, subnav price)
+    Label tiny:     12px / 17.16px / 400  (stat labels)
+    Rating big:     100px / 100px  / 600
+    Stat number:    22px / 31.46px / 800 (font-extrabold)
+    Card name:      22px / 27.5px  / 800 (font-extrabold)
+
+  Borders:
+    Section dividers:  1px solid #ebebeb
+    Card borders:      1px solid #dddddd
+    Buttons outline:   1px solid #222222
+    Border-radius:     8px (buttons), 12px (cards, map), 24px (host card), 9999px (pills, avatars)
+
+  Shadows:
+    Card shadow:       0 6px 16px rgba(0,0,0,0.12)
+    Button shadow:     0 1px 4px rgba(0,0,0,0.18)
+    Claim shadow:      0 2px 8px rgba(0,0,0,0.06)
+    Search shadow:     0 1px 4px rgba(0,0,0,0.08)
+
+  Layout:
+    Page max-width:    1280px
+    Page padding:      0 80px (= 1120px content)
+    Section padding:   48px 80px (= 48px vertical, 80px horizontal inside 1280px)
+    Body grid:         652px + 96px gap + 372px = 1120px
+    Host grid:         340px + 48px gap + 732px = 1120px
+    Photo grid gap:    8px
+    Sleep grid:        316px + 20px + 316px = 652px
+    Amenity grid:      318px + 16px + 318px = 652px
+    Review grid:       520px + 80px + 520px = 1120px
+    Co-host grid:      3 × ~238.7px, gap-x 8px, gap-y 16px
+*/
